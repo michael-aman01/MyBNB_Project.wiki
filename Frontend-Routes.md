@@ -2,9 +2,12 @@
 
 
 - `/login`
-     - login form
+     - Sessionform
 - `/signup`
-     - sign up form
+     - Sessionform
+- `/users/:userId`
+     - ProfileComponent
+     - ListingsComponent
 - `/listings`
      - listings index
 - `/listings/:listingId`
