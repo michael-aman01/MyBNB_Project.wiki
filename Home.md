@@ -11,5 +11,6 @@ Welcome to MyBNB wiki homepage!
 - [Schema](https://github.com/michael-aman01/MyBNB_Project/wiki/Schema)
 - [Sample State](https://github.com/michael-aman01/MyBNB_Project/wiki/Sample-State)
 - [Backend Routes](https://github.com/michael-aman01/MyBNB_Project/wiki/Backend-Routes)
+- [Frontend Routes](https://github.com/michael-aman01/MyBNB_Project/wiki/Frontend-Routes)
 
 
