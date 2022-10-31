@@ -22,6 +22,7 @@ session_token   | string  | not null, unique
 
 ## `LISTINGS`
 
+
 | column name  | DT | restraints      |
 | ------------ | --------- | ------------- |
 |`id`          | bigint    | not null, primary key |
@@ -31,7 +32,7 @@ session_token   | string  | not null, unique
 |`zip_code`    | string    | not null |
 |`state`       | string    | not null |
 |`country`     | string    | not null |
-|`type`| string   | not null |
+|`listingType`| string   | not null |
 |`max_guests`  | integer   | not null |
 |`price` | integer   | not null |
 |`cleaning_fee`| integer   | not null |
@@ -81,7 +82,6 @@ num_guests	      | integer  | not null
 |`id`          | bigint    | not null, primary key |
 |`user_id`     | bigint    | not null, foreign key |
 |`listing_id`  | bigint    | not null, foreign key |
-|`location`    | int       | not null |
 |`host_rating`| int      | not null |
 |`check_in`    | int       | not null |
 |`description` | text      | not null |
@@ -91,3 +91,4 @@ num_guests	      | integer  | not null
 - `listing_id` references `listing`
 - `user_id` references `user`
 - `belongs_to user`
+
