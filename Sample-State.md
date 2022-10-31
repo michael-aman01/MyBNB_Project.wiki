@@ -1,4 +1,5 @@
 
+
 ```  
 {
     entities: {
@@ -11,7 +12,7 @@
                 zipCode: '94108',
                 state: 'California',
                 country: 'USA',
-                propertyType: 'apartment',
+                listingType: 'apartment',
                 maxGuests: 12,
                 price: 150,
                 cleaningFee: 50,
@@ -27,19 +28,14 @@
                 id: 20,
                 userId: 1,
                 listingId: 1,
+                hostRating: 5,
                 description: 'Had an awesome weekend',
                 cleanliness: 1,
                 accuracy: 3,
-                location: 3,
                 checkIn: 5
             }
         },
-         <!-- "images":{
-        "1": {
-            "postId": "1",
-            "imageUrl": "https://www.photo.com/2"
-        } -->
-      },
+
         bookings: {
             1: {
                 id: 1,
