@@ -4,8 +4,7 @@
 ## API Endpoints
 
 ### `HTML`
-+ `GET /` - returns static root page
-
++ GET '*path', to: "static_pages#frontend_index
 
 ### `users`
 + `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
