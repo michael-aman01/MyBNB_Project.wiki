@@ -7,6 +7,9 @@ column          |  DT     |   restraints
 id              | integer | primary, not null, unique
 username        | string  | not null, unique
 email           | string  | not null, unique
+first_name           | string  | not null
+last_name           | string  | not null
+birthdate           | string  | not null
 password_digest | string  | not null
 session_token   | string  | not null, unique
 
@@ -19,19 +22,29 @@ session_token   | string  | not null, unique
 
 ## `LISTINGS`
 
-column          |  DT     |   restraints
-----------------|---------|---------------------------    
-id              | integer | primary, not null, unique
-title           | string  | not null
-price           | integer | not null
-location        | string  | not null
-user_id     | string    | not null
+| column name  | DT | restraints      |
+| ------------ | --------- | ------------- |
+|`id`          | bigint    | not null, primary key |
+|`user_id`    | bigint    | not null, foreign key |
+|`street_address`| string  | not null, unique |
+|`city`        | string    | not null |
+|`zip_code`    | string    | not null |
+|`state`       | string    | not null |
+|`country`     | string    | not null |
+|`type`| string   | not null |
+|`max_guests`  | integer   | not null |
+|`price` | integer   | not null |
+|`cleaning_fee`| integer   | not null |
+|`description` | text      | not null |
+|`num_beds`    | integer   | not null |
+|`num_baths`   | float   | not null |
+|`num_bedrooms`| integer   | not null |
 
 - index on `user_id, unique true`
 - `user_id` references `users`
 - `belongs_to user`
 - `has_many reviews`
-
+- `has_many bookings`
 
 
 ## `IMAGES`
@@ -49,23 +62,31 @@ url 		        | string  | unique, not null
 column          |  DT      |   restraints
 ----------------|----------|---------------------------    
 id              | integer  | primary, not null, unique
-date		        | datetime | not null
+start_date		        | datetime | not null
+end_date		        | datetime | not null
 listing_id	    | integer  | unique, not null, foreign key
 user_id		      | integer  | unique, not null, foreign key
+num_guests	      | integer  | not null
 
 -`listing_id` references `listing`
 -`user_id` references `user`
 - `belongs_to user`
+- `has_one posting`
+
 
 ## `REVIEWS`
 
-column          |  DT      |   restraints
-----------------|----------|---------------------------    
-id              | integer  | primary, not null, unique
-date		        | datetime | not null
-listing_id	    | integer  | unique, not null, foreign key
-user_id		      | integer  | unique, not null, foreign key
-content | text | not null
+| column name  | DT | restraints      |
+| ------------ | --------- | ------------- |
+|`id`          | bigint    | not null, primary key |
+|`user_id`     | bigint    | not null, foreign key |
+|`listing_id`  | bigint    | not null, foreign key |
+|`location`    | int       | not null |
+|`host_rating`| int      | not null |
+|`check_in`    | int       | not null |
+|`description` | text      | not null |
+|`cleanliness` | int       | not null |
+|`accuracy`    | int       | not null |
 
 - `listing_id` references `listing`
 - `user_id` references `user`
