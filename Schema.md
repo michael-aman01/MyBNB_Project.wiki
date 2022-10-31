@@ -5,11 +5,9 @@
 column          |  DT     |   restraints
 ----------------|---------|---------------------------    
 id              | integer | primary, not null, unique
-username        | string  | not null, unique
 email           | string  | not null, unique
 first_name           | string  | not null
 last_name           | string  | not null
-birthdate           | string  | not null
 password_digest | string  | not null
 session_token   | string  | not null, unique
 
@@ -47,16 +45,6 @@ session_token   | string  | not null, unique
 - `has_many reviews`
 - `has_many bookings`
 
-
-## `IMAGES`
-column          |  DT     |   restraints
-----------------|---------|---------------------------    
-id              | integer | primary, not null, unique
-listing_id	    | integer | unique, not null, foreign key
-url 		        | string  | unique, not null
-
--`listing_id` references `listings`
--`belongs_to listing`
 
 ## `BOOKINGS`
 
