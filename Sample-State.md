@@ -36,8 +36,8 @@
         },
          <!-- "images":{
         "1": {
-            "post_id": "1",
-            "image_url": "https://www.photo.com/2"
+            "postId": "1",
+            "imageUrl": "https://www.photo.com/2"
         } -->
       },
         bookings: {
