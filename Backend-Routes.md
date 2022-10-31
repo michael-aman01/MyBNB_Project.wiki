@@ -13,13 +13,14 @@
 
 
 ### `listings`
-+ `GET /api/posts` - returns relevant bnb offerings (filtered by location)
-+ `GET /api/posts/:id` - returns post
-+ `POST /api/posts` - creates a post
-+ `PATCH /api/posts/:id` - edit a post
-+ `DELETE /api/posts/:id` - remove a post
++ `GET /api/listings` - returns relevant bnb offerings (filtered by location)
++ `GET /api/listings/:id` - returns listing
++ `POST /api/listings` - creates a listing
++ `PATCH /api/listings/:id` - edit a listing
++ `DELETE /api/listings/:id` - remove a listing
 
 ### `reviews`
-+ `POST /api/posts/:id/reviews` - returns post
-+ `PATCH /api/posts/:id` - edit a post
-+ `DELETE /api/posts/:id` - remove a post
++  `GET /api/listings/:listing_id/reviews/:review_id` - returns listing
++ `POST /api/listings/:listing_id/reviews` - create a review for a listing
++ `PATCH /api/listings/:listing_id/reviews/:review_id` - edit a review
++ `DELETE /api/listings/:listing_id/reviews/:review_id` - remove a review from a listing
